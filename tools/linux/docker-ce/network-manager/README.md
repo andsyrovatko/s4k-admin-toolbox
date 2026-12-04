@@ -39,7 +39,7 @@ A lightweight, production-ready Bash utility to manage external Docker bridge ne
    ./docker-network-manager.sh info
    ```
    Example:  
-   ![Status Preview](assets/status-screen-new.png)
+   ![Status Preview](assets/info-screen-new.png)
 
 2. **Sync existing external networks:**
    ```bash
